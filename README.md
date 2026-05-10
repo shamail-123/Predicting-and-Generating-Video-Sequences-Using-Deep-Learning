@@ -1,0 +1,2 @@
+# Predicting-and-Generating-Video-Sequences-Using-Deep-Learning
+In this project, A video prediction model that generates future frames based on short input sequences from the UCF101 dataset, a dataset capturing various human activities. The primary goal is to predict multiple consecutive frames to create a coherent video clip.By learning motion patterns, the model will simulate and predict ongoing actions .
